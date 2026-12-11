@@ -1,0 +1,47 @@
+Id,Label,Type
+1,Brightwave Technologies,organization
+2,Leave Policy,document
+3,Full-time employees,group
+4,Annual leave,leave type
+5,Carry-over,concept
+6,Line manager,role
+7,Department head,role
+8,Sick leave,leave type
+9,Parental leave,leave type
+10,Bereavement leave,leave type
+11,Marriage leave,leave type
+12,Work From Home Policy,document
+13,Employees,group
+14,Probation period,concept
+15,Office days,concept
+16,Core hours,concept
+17,VP of People,role
+18,Home-office setup allowance,benefit
+19,Internet allowance,benefit
+20,Company laptop,asset
+21,VPN,tool
+22,IT Access Policy,document
+23,IT service desk,organization
+24,Head of IT Security,role
+25,Access tiers,concept
+26,Privileged access,access tier
+27,Contractors,group
+28,Personal data,concept
+29,HR,organization
+30,HR portal,tool
+31,Password and Authentication Policy,document
+32,Multi-factor authentication,concept
+33,Authenticator app,tool
+34,Hardware security key,tool
+35,Password manager,tool
+36,Travel and Expenses Policy,document
+37,Travel portal,tool
+38,VP,role
+39,Alcohol,expense
+40,Personal vehicle,asset
+41,Code of Conduct,document
+42,Ethics Line,tool
+43,Compliance,organization
+44,Confidential information,concept
+45,Customer data,concept
+46,Source code,concept

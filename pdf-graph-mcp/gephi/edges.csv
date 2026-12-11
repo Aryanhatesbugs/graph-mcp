@@ -1,0 +1,45 @@
+Source,Target,Type,Label,Document,Page
+2,4,Directed,governs,01_Leave_Policy.pdf,1
+3,4,Directed,receive,01_Leave_Policy.pdf,1
+5,4,Directed,applies to,01_Leave_Policy.pdf,1
+6,4,Directed,approves,01_Leave_Policy.pdf,1
+7,4,Directed,approves leave longer than 10 days,01_Leave_Policy.pdf,1
+2,8,Directed,includes,01_Leave_Policy.pdf,1
+2,9,Directed,includes,01_Leave_Policy.pdf,1
+2,10,Directed,includes,01_Leave_Policy.pdf,1
+2,11,Directed,includes,01_Leave_Policy.pdf,1
+12,16,Directed,sets,02_Work_From_Home_Policy.pdf,1
+13,14,Directed,may work from home after,02_Work_From_Home_Policy.pdf,1
+7,15,Directed,agrees split of office days with teams,02_Work_From_Home_Policy.pdf,1
+17,13,Directed,approves fully remote arrangements,02_Work_From_Home_Policy.pdf,1
+13,18,Directed,receive,02_Work_From_Home_Policy.pdf,1
+19,13,Directed,paid to,02_Work_From_Home_Policy.pdf,1
+20,21,Directed,must use,02_Work_From_Home_Policy.pdf,1
+12,19,Directed,includes,02_Work_From_Home_Policy.pdf,1
+22,25,Directed,defines,03_IT_Access_Policy.pdf,1
+23,25,Directed,handles access requests for,03_IT_Access_Policy.pdf,1
+6,25,Directed,approves Tier 2 access,03_IT_Access_Policy.pdf,1
+24,26,Directed,approves privileged access,03_IT_Access_Policy.pdf,1
+27,22,Directed,receive time-limited accounts,03_IT_Access_Policy.pdf,1
+29,28,Directed,may view,03_IT_Access_Policy.pdf,1
+6,28,Directed,may view,03_IT_Access_Policy.pdf,1
+28,30,Directed,must only be shared through,03_IT_Access_Policy.pdf,1
+27,27,Directed,have accounts expiring after 90 days,03_IT_Access_Policy.pdf,1
+31,32,Directed,requires,04_Password_Policy.pdf,1
+32,33,Directed,uses by default,04_Password_Policy.pdf,1
+26,34,Directed,requires,04_Password_Policy.pdf,1
+31,35,Directed,requires use of,04_Password_Policy.pdf,1
+23,32,Directed,receives reports of lost MFA devices,04_Password_Policy.pdf,1
+36,37,Directed,requires booking through,05_Travel_and_Expenses_Policy.pdf,1
+6,36,Directed,"approves trips under $1,000",05_Travel_and_Expenses_Policy.pdf,1
+7,36,Directed,"approves trips of $1,000 or more",05_Travel_and_Expenses_Policy.pdf,1
+38,36,Directed,approves international trips,05_Travel_and_Expenses_Policy.pdf,1
+36,39,Directed,excludes,05_Travel_and_Expenses_Policy.pdf,1
+36,40,Directed,reimburses business use of,05_Travel_and_Expenses_Policy.pdf,1
+41,44,Directed,defines,06_Code_of_Conduct.pdf,1
+44,45,Directed,includes,06_Code_of_Conduct.pdf,1
+44,46,Directed,includes,06_Code_of_Conduct.pdf,1
+42,41,Directed,receives reports from employees,06_Code_of_Conduct.pdf,1
+43,41,Directed,receives gift declarations,06_Code_of_Conduct.pdf,1
+6,41,Directed,receives reports under,06_Code_of_Conduct.pdf,1
+29,41,Directed,receives reports under,06_Code_of_Conduct.pdf,1

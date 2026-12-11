@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://gexf.net/1.2draft" version="1.2">
+<graph mode="static" defaultedgetype="directed">
+<attributes class="node">
+<attribute id="0" title="type" type="string"/>
+</attributes>
+<attributes class="edge">
+<attribute id="0" title="document" type="string"/>
+<attribute id="1" title="page" type="integer"/>
+</attributes>
+<nodes>
+<node id="1" label="Brightwave Technologies"><attvalues><attvalue for="0" value="organization"/></attvalues></node>
+<node id="2" label="Leave Policy"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="3" label="Full-time employees"><attvalues><attvalue for="0" value="group"/></attvalues></node>
+<node id="4" label="Annual leave"><attvalues><attvalue for="0" value="leave type"/></attvalues></node>
+<node id="5" label="Carry-over"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="6" label="Line manager"><attvalues><attvalue for="0" value="role"/></attvalues></node>
+<node id="7" label="Department head"><attvalues><attvalue for="0" value="role"/></attvalues></node>
+<node id="8" label="Sick leave"><attvalues><attvalue for="0" value="leave type"/></attvalues></node>
+<node id="9" label="Parental leave"><attvalues><attvalue for="0" value="leave type"/></attvalues></node>
+<node id="10" label="Bereavement leave"><attvalues><attvalue for="0" value="leave type"/></attvalues></node>
+<node id="11" label="Marriage leave"><attvalues><attvalue for="0" value="leave type"/></attvalues></node>
+<node id="12" label="Work From Home Policy"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="13" label="Employees"><attvalues><attvalue for="0" value="group"/></attvalues></node>
+<node id="14" label="Probation period"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="15" label="Office days"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="16" label="Core hours"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="17" label="VP of People"><attvalues><attvalue for="0" value="role"/></attvalues></node>
+<node id="18" label="Home-office setup allowance"><attvalues><attvalue for="0" value="benefit"/></attvalues></node>
+<node id="19" label="Internet allowance"><attvalues><attvalue for="0" value="benefit"/></attvalues></node>
+<node id="20" label="Company laptop"><attvalues><attvalue for="0" value="asset"/></attvalues></node>
+<node id="21" label="VPN"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="22" label="IT Access Policy"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="23" label="IT service desk"><attvalues><attvalue for="0" value="organization"/></attvalues></node>
+<node id="24" label="Head of IT Security"><attvalues><attvalue for="0" value="role"/></attvalues></node>
+<node id="25" label="Access tiers"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="26" label="Privileged access"><attvalues><attvalue for="0" value="access tier"/></attvalues></node>
+<node id="27" label="Contractors"><attvalues><attvalue for="0" value="group"/></attvalues></node>
+<node id="28" label="Personal data"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="29" label="HR"><attvalues><attvalue for="0" value="organization"/></attvalues></node>
+<node id="30" label="HR portal"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="31" label="Password and Authentication Policy"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="32" label="Multi-factor authentication"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="33" label="Authenticator app"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="34" label="Hardware security key"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="35" label="Password manager"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="36" label="Travel and Expenses Policy"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="37" label="Travel portal"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="38" label="VP"><attvalues><attvalue for="0" value="role"/></attvalues></node>
+<node id="39" label="Alcohol"><attvalues><attvalue for="0" value="expense"/></attvalues></node>
+<node id="40" label="Personal vehicle"><attvalues><attvalue for="0" value="asset"/></attvalues></node>
+<node id="41" label="Code of Conduct"><attvalues><attvalue for="0" value="document"/></attvalues></node>
+<node id="42" label="Ethics Line"><attvalues><attvalue for="0" value="tool"/></attvalues></node>
+<node id="43" label="Compliance"><attvalues><attvalue for="0" value="organization"/></attvalues></node>
+<node id="44" label="Confidential information"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="45" label="Customer data"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+<node id="46" label="Source code"><attvalues><attvalue for="0" value="concept"/></attvalues></node>
+</nodes>
+<edges>
+<edge id="1" source="2" target="4" label="governs"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="2" source="3" target="4" label="receive"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="3" source="5" target="4" label="applies to"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="4" source="6" target="4" label="approves"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="5" source="7" target="4" label="approves leave longer than 10 days"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="6" source="2" target="8" label="includes"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="7" source="2" target="9" label="includes"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="8" source="2" target="10" label="includes"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="9" source="2" target="11" label="includes"><attvalues><attvalue for="0" value="01_Leave_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="10" source="12" target="16" label="sets"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="11" source="13" target="14" label="may work from home after"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="12" source="7" target="15" label="agrees split of office days with teams"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="13" source="17" target="13" label="approves fully remote arrangements"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="14" source="13" target="18" label="receive"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="15" source="19" target="13" label="paid to"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="16" source="20" target="21" label="must use"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="17" source="12" target="19" label="includes"><attvalues><attvalue for="0" value="02_Work_From_Home_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="18" source="22" target="25" label="defines"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="19" source="23" target="25" label="handles access requests for"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="20" source="6" target="25" label="approves Tier 2 access"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="21" source="24" target="26" label="approves privileged access"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="22" source="27" target="22" label="receive time-limited accounts"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="23" source="29" target="28" label="may view"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="24" source="6" target="28" label="may view"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="25" source="28" target="30" label="must only be shared through"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="26" source="27" target="27" label="have accounts expiring after 90 days"><attvalues><attvalue for="0" value="03_IT_Access_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="27" source="31" target="32" label="requires"><attvalues><attvalue for="0" value="04_Password_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="28" source="32" target="33" label="uses by default"><attvalues><attvalue for="0" value="04_Password_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="29" source="26" target="34" label="requires"><attvalues><attvalue for="0" value="04_Password_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="30" source="31" target="35" label="requires use of"><attvalues><attvalue for="0" value="04_Password_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="31" source="23" target="32" label="receives reports of lost MFA devices"><attvalues><attvalue for="0" value="04_Password_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="32" source="36" target="37" label="requires booking through"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="33" source="6" target="36" label="approves trips under $1,000"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="34" source="7" target="36" label="approves trips of $1,000 or more"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="35" source="38" target="36" label="approves international trips"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="36" source="36" target="39" label="excludes"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="37" source="36" target="40" label="reimburses business use of"><attvalues><attvalue for="0" value="05_Travel_and_Expenses_Policy.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="38" source="41" target="44" label="defines"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="39" source="44" target="45" label="includes"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="40" source="44" target="46" label="includes"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="41" source="42" target="41" label="receives reports from employees"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="42" source="43" target="41" label="receives gift declarations"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="43" source="6" target="41" label="receives reports under"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+<edge id="44" source="29" target="41" label="receives reports under"><attvalues><attvalue for="0" value="06_Code_of_Conduct.pdf"/><attvalue for="1" value="1"/></attvalues></edge>
+</edges>
+</graph>
+</gexf>

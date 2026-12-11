@@ -1,0 +1,69 @@
+# PDF graph assistant (local MCP server)
+
+Ask questions about your PDFs in Claude desktop. The server stores a knowledge graph and text chunks on your laptop. Claude does the reading, so no API key is needed. Adding a PDF later updates the graph; nothing is retrained.
+
+## 1. Install (Windows, PowerShell)
+
+```powershell
+cd <folder where you unzipped this>
+python -m venv .venv
+.\.venv\Scripts\pip install -r requirements.txt
+.\.venv\Scripts\python -m pytest -q tests      # should print: 10 passed
+```
+
+Only pip is needed. No Docker, no admin rights.
+
+## 2. Connect it to Claude desktop
+
+Open Claude desktop, then go to **Settings → Developer → Edit Config**. This opens `claude_desktop_config.json`. Add a `pdf-graph` entry under `mcpServers`, using full paths:
+
+```json
+{
+  "mcpServers": {
+    "pdf-graph": {
+      "command": "C:\\full\\path\\to\\pdf-graph-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\full\\path\\to\\pdf-graph-mcp\\server.py"]
+    }
+  }
+}
+```
+
+Save the file and restart Claude desktop. The tools should appear in the chat's tool list.
+
+The database is `knowledge.db` in this folder. To store it elsewhere, set the `PDF_GRAPH_DB` environment variable.
+
+## 3. Use it
+
+Type something like:
+
+> Add the PDF at C:\Users\you\Documents\contract.pdf and build its graph.
+
+Claude will call `add_pdf`, then work through `get_chunks` and `save_extraction` until the document is fully extracted. After that, ask questions:
+
+> What does the contract say about termination?
+
+Claude calls `search` and answers with the document name and page.
+
+Other requests that work:
+- "List the documents you have." (`list_documents`)
+- "Remove contract.pdf." (`remove_document`)
+
+## How it works
+
+| Tool | What it does |
+|---|---|
+| `add_pdf` | Reads the PDF's text, splits it into chunks, and stores them with page numbers. Duplicates (same file contents) are rejected. |
+| `get_chunks` | Returns the next batch of chunks that still need graph extraction. |
+| `save_extraction` | Stores the entities and relations Claude found in one chunk. Names are matched case-insensitively, so "Acme" and "acme" become one node. |
+| `search` | Full-text search over the chunks, plus the relations of any matching entities. Every result carries its document and page. |
+| `list_documents` | Shows what's loaded and how much has been extracted. |
+| `remove_document` | Deletes a document's chunks and any entities that no longer appear in another document. |
+
+Storage is one SQLite file (`knowledge.db`), so there is nothing else to install.
+
+## Limits of this first version
+
+- **Scanned PDFs** have no text layer and are rejected with a message. They need OCR first.
+- **Search is keyword-based**, not semantic. A question using different words from the document may miss. Adding embeddings is the next step.
+- **Extraction quality depends on Claude's reading.** Large documents take many batches, and the same thing can get different names in different chunks.
+- **Privacy:** the PDF text Claude reads is sent to Anthropic through Claude desktop. Confirm that's allowed for your documents before using real files.
